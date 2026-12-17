@@ -8,6 +8,15 @@ set -euo pipefail
 #   - directory: optional path to folder (defaults to current directory ".")
 #   - step_seconds: optional interval between photos (defaults to 3600 = 1 hour)
 
+
+# Background: photos can be named in order using Digikam:
+#  - Set View / Sort items by "manual and date"
+#  - drag thumbnails into desired order
+#  - select all images, then then select Item > Rename... (or press F2) to open 
+#  the rename dialog. Add a padded sequence token such as ###_[file] 
+#  (for example 001_IMG_1042.JPG, 002_IMG_1039.JPG) so alphabetical sorting 
+#  matches your visual order.
+
 START_DATE="${1:?Usage: photo_time_stamp_incrementer.sh \"YYYY-MM-DD HH:MM:SS\" [directory] [step_seconds]}"
 TARGET_DIR="${2:-.}"
 TARGET_DIR="${2:-.}"
