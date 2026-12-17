@@ -8,7 +8,7 @@ set -euo pipefail
 #   - directory: optional path to folder (defaults to current directory ".")
 #   - step_seconds: optional interval between photos (defaults to 3600 = 1 hour)
 
-START_DATE="${1:?Usage: time_stamp.sh \"YYYY-MM-DD HH:MM:SS\" [directory] [step_seconds]}"
+START_DATE="${1:?Usage: photo_time_stamp_incrementer.sh \"YYYY-MM-DD HH:MM:SS\" [directory] [step_seconds]}"
 TARGET_DIR="${2:-.}"
 TARGET_DIR="${2:-.}"
 STEP_SECONDS="${3:-3600}"
